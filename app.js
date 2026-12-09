@@ -211,7 +211,7 @@ if (checkoutForm && checkoutBtn) {
     const orderList = cart.map(item => `- ${item.name} (${item.quantity} x ${rupiah(item.price)}) = ${rupiah(item.total)}`).join('\n');
     const message = `Data Customer\nNama: ${name}\nEmail: ${email}\nNo HP: ${phone}\n\nData Pesanan:\n${orderList}\n\nTOTAL: ${rupiah(totalPrice)}\nTerima kasih.`;
 
-    window.open('https://wa.me/6281234567890?text=' + encodeURIComponent(message), '_blank');
+    window.open('https://wa.me/6287822279082?text=' + encodeURIComponent(message), '_blank');
   });
 }
 
